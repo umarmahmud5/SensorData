@@ -2646,5 +2646,7 @@
     "diagramTop": 2,
     "reviewer": "A security architect",
     "threatTop": 7
-  }
+  },
+  "released_at": "2026-12-07",
+  "release_version": "ver 1.0"
 }
